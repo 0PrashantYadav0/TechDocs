@@ -73,6 +73,7 @@ flowchart TB
     CICD2 --> CLOUD2["cloud-and-serverless (architecture)<br/>+ data-engineering (warehouses, streaming)"]
     CLOUD2 --> SE["search-systems (ranking)<br/>+ performance-engineering (load testing)"]
     SE --> GTM["global-traffic-management<br/>(GSLB, anycast, multi-CDN, failover)"]
+    GTM --> CAP["capacity-planning-and-finops<br/>(forecasting, autoscaling, unit cost)"]
     end
     subgraph L5["L5 - EXPERT - judgment & people"]
     M["engineering-leadership"]
@@ -173,6 +174,8 @@ Start here regardless of experience — these are the mental models everything e
     (algorithms) — CDNs & edge computing, AES/RSA/ECC/DH in practice.
 20. **[global-traffic-management/](./global-traffic-management/README.md)** — DNS-based GSLB,
     anycast & BGP, multi-CDN steering, and regional evacuation with capacity headroom.
+21. **[capacity-planning-and-finops/](./capacity-planning-and-finops/README.md)** — queueing &
+    headroom math, demand forecasting, autoscaling, unit economics, commitments & spot.
 
 ### Stage 5 — L5 Expert (judgment & people)
 1. **[engineering-leadership/](./engineering-leadership/README.md)** — the career ladder,
@@ -214,6 +217,7 @@ Start here regardless of experience — these are the mental models everything e
 | [data-engineering/](./data-engineering/README.md) | L2 – L4 | Data pipelines (ETL/ELT), warehouses & lakehouses, streaming at scale, CDC |
 | [search-systems/](./search-systems/README.md) | L2 – L4 | Inverted indexes, Elasticsearch/OpenSearch, BM25 ranking, autocomplete & facets |
 | [performance-engineering/](./performance-engineering/README.md) | L2 – L4 | Latency budgets & percentiles, profiling/flame graphs, load testing & capacity |
+| [capacity-planning-and-finops/](./capacity-planning-and-finops/README.md) | L3 – L4 | Little's Law & headroom, demand forecasting, autoscaling, cost allocation, unit economics, commitments & spot |
 | [engineering-leadership/](./engineering-leadership/README.md) | L5 | Career ladder, technical leadership, the EM transition, career-long wisdom |
 
 ### Deep-dive references (networking, protocols, crypto)
@@ -269,6 +273,7 @@ TechDocs/
 ├── data-engineering/                <- data pipelines, warehouses, lakehouses, streaming at scale
 ├── search-systems/                  <- inverted indexes, Elasticsearch, ranking, autocomplete
 ├── performance-engineering/         <- latency budgets, profiling, load testing, capacity
+├── capacity-planning-and-finops/    <- forecasting, autoscaling, cost allocation, optimization
 ├── engineering-leadership/          <- career ladder, tech leadership, EM, wisdom
 │
 │   # Deep-dive references

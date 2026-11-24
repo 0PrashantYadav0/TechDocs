@@ -91,8 +91,9 @@ L3 Intermediate → L4 Advanced → L5 Expert**.
 - [x] **Global traffic management** — anycast, GSLB, multi-CDN failover — a step past
   `networking/cdns-and-edge.md`. → now
   [global-traffic-management/](./global-traffic-management/README.md).
-- [ ] **Capacity planning & FinOps** — cost-aware architecture at scale, a companion
-  to `architecture-patterns/deployment-and-cost.md`.
+- [x] **Capacity planning & FinOps** — cost-aware architecture at scale, a companion
+  to `architecture-patterns/deployment-and-cost.md`. → now
+  [capacity-planning-and-finops/](./capacity-planning-and-finops/README.md).
 
 ## L5 · Expert
 

@@ -80,8 +80,9 @@ L3 Intermediate → L4 Advanced → L5 Expert**.
 - [x] **Vector databases & embeddings for retrieval** — the missing infrastructure
   chapter behind `ai-ml/generative-ai-in-practice.md`'s RAG discussion. → now
   [vector-databases/](./vector-databases/README.md).
-- [ ] **LLM evaluation, guardrails & red-teaming** — shipping GenAI safely, a gap next
-  to `ai-ml/mlops.md`.
+- [x] **LLM evaluation, guardrails & red-teaming** — shipping GenAI safely, a gap next
+  to `ai-ml/mlops.md`. → now
+  [llm-evaluation-and-guardrails/](./llm-evaluation-and-guardrails/README.md).
 - [x] **Multi-tenant architecture** — data isolation models (siloed/pooled/bridge),
   noisy-neighbor mitigation. → now
   [multi-tenant-architecture/](./multi-tenant-architecture/README.md).
